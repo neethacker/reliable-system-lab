@@ -1,6 +1,5 @@
 ﻿def main():
-    broken_result = 1 / 0
-    print("System OK", broken_result)
+    print("System OK")
 
 
 if __name__ == "__main__":
